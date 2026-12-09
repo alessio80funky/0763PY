@@ -6,7 +6,7 @@ print(message)
 print(message.upper())#HELLO PYTHON
 print(message.replace("python", "world"))#hello world
 
-#int (integer -> 完全なる) & float（浮き）  整数・所数
+#int (integer -> 完全なる) & float（浮き）  整数・少数
 
 score = 85
 count = 3
